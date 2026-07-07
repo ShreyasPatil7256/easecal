@@ -1,0 +1,31 @@
+{
+  "name": "easecal",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host :: --port 8080",
+    "dev:vercel": "vercel dev",
+    "build": "vite build",
+    "build:dev": "vite build --mode development",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.110.0",
+    "clsx": "^2.1.1",
+    "groq-sdk": "^1.3.0",
+    "lucide-react": "^1.22.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-router-dom": "^7.18.1",
+    "recharts": "^3.9.1",
+    "resend": "^4.0.1",
+    "tailwind-merge": "^2.5.5"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.2",
+    "@vitejs/plugin-react": "^6.0.3",
+    "tailwindcss": "^4.3.2",
+    "vercel": "^37.14.0",
+    "vite": "^8.1.2"
+  }
+}
