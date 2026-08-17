@@ -25,7 +25,7 @@ export default function Scanner() {
       const dataUrl = await readAsDataURL(file);
       setPreview(dataUrl);
       const resp = await groq.chat.completions.create({
-        model: "meta-llama/llama-4-scout-17b-16e-instruct",
+        model: "qwen/qwen3.6-27b" || "openai/gpt-oss-20b",
         messages: [{
           role: "user",
           content: [
