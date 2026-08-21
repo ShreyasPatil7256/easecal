@@ -12,7 +12,7 @@ export default function Diet() {
     setErr(""); setPlan(""); setLoading(true);
     try {
       const resp = await groq.chat.completions.create({
-        model: "llama-3.3-70b-versatile",
+        model: "qwen/qwen3.6-27b",
         messages: [
           { role: "system", content: "You are a certified nutritionist. Return a concise, actionable one-day meal plan (breakfast, lunch, dinner, snacks) with approximate calories per meal and a short daily tip. Use plain text with clear headings, no markdown." },
           { role: "user", content:
